@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.keystore
+*.secret
+secrets/
+credentials.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+__pycache__/
+.venv/
+venv/
+
+# Local databases & backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.dump
+*.bak
+*.tar.gz
+dump.rdb
+appendonly.aof
+pgdata/
+backups/
+
+# Logs, temp & OS/IDE
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+tmp/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
